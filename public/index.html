@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Vista Resort - Luxury Redefined</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="discount-banner">
+        Celebrate Diwali with us! Enjoy 20% OFF on all bookings from Nov 1st to Nov 15th, 2026!
+    </div>
+    <!-- Background Gradient/Image -->
+    <div class="bg-overlay"></div>
+
+    <header class="glass-header">
+        <nav>
+            <div class="logo">
+                <h1>Royal <span class="highlight">Vista</span> Resort</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#rooms">Rooms</a>
+                <a href="dashboard.html">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Experience the <br> <span class="gold-text">Golden Standard</span> of Luxury</h2>
+                <p>Where elegance meets comfort in the heart of the city.</p>
+            </div>
+
+            <!-- Floating Booking Bar -->
+            <div class="booking-bar-container">
+                <form id="bookingForm" class="glass-panel horizontal-form">
+                    <div class="form-group-inline">
+                        <label for="guestName">GUEST NAME</label>
+                        <input type="text" id="guestName" name="guestName" required placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group-inline">
+                        <label for="roomType">ROOM TYPE</label>
+                        <select id="roomType" name="roomType" required>
+                            <option value="">Select Room</option>
+                            <option value="Standard">Standard (₹100)</option>
+                            <option value="Deluxe">Deluxe (₹150)</option>
+                            <option value="Suite">Suite (₹250)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group-inline">
+                        <label for="checkInDate">CHECK-IN</label>
+                        <input type="date" id="checkInDate" name="checkInDate" required>
+                    </div>
+
+                    <div class="form-group-inline">
+                        <label for="checkOutDate">CHECK-OUT</label>
+                        <input type="date" id="checkOutDate" name="checkOutDate" required>
+                    </div>
+
+                    <div class="form-group-inline action-group">
+                        <div class="price-preview">
+                            <span id="totalCostDisplay">₹0</span>
+                        </div>
+                        <button type="submit" class="btn-royal">BOOK STAY</button>
+                    </div>
+                </form>
+                <div id="message" class="message"></div>
+            </div>
+        </section>
+
+        <!-- Room Showcase Cards (Visual only for now, can be linked to select) -->
+        <section id="rooms" class="room-showcase">
+            <h3 class="section-title">Our Accommodations</h3>
+            <div class="room-grid">
+                <div class="room-card glass-panel">
+                    <h4>Standard Room</h4>
+                    <p class="price">₹100 / NIGHT</p>
+                    <p class="desc">Cozy comfort for the solo traveler.</p>
+                </div>
+                <div class="room-card glass-panel featured">
+                    <div class="badge">POPULAR</div>
+                    <h4>Deluxe Room</h4>
+                    <p class="price">₹150 / NIGHT</p>
+                    <p class="desc">Spacious elegance with city views.</p>
+                </div>
+                <div class="room-card glass-panel">
+                    <h4>Royal Suite</h4>
+                    <p class="price">₹250 / NIGHT</p>
+                    <p class="desc">The ultimate luxury experience.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Royal Vista Resort. Excellence in Hospitality.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
